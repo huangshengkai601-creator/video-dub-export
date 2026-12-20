@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+out/
+_dub_*/
+.tts_cache/
+*.mp4
+*.mp3
+*.wav
+*.ass
+*.srt
+!examples/*.json
